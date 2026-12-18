@@ -1,0 +1,41 @@
+/* Card eka */
+a.bg-neutral-primary-soft {
+  text-decoration: none;
+  background-color: #f0f9ff !important; /* Solid light blue */
+  border: 1px solid #bae6fd !important; /* Soft blue border */
+  border-radius: 16px !important;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover karaddi podi widiyata uda yanawa + colour eka thawa light wenawa */
+a.bg-neutral-primary-soft:hover {
+  transform: translateY(-6px);
+  background-color: #e0f2fe !important; /* Thawa podi deep light blue */
+  border-color: #7dd3fc !important;
+  box-shadow: 0 12px 24px rgba(59, 130, 246, 0.15);
+}
+
+/* Heading eka */
+a.bg-neutral-primary-soft h5 {
+  color: #0f172a !important;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+a.bg-neutral-primary-soft:hover h5 {
+  color: #0369a1 !important; /* Hover karaddi blue */
+}
+
+/* Paragraph eka */
+a.bg-neutral-primary-soft p {
+  color: #475569 !important;
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+a.bg-neutral-primary-soft:hover p {
+  color: #334155 !important;
+}
