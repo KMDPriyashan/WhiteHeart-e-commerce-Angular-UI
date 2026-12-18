@@ -1,3 +1,32 @@
 .home-container{
     margin-top: 20%;
 }
+.row-02 {
+  display: flex;
+  justify-content: center;  /* Cards 3 page eke madata gannawa */
+  align-items: center;      /* Vertically center karanawa */
+  gap: 20px;                /* Cards athara podi gap ekak */
+  flex-wrap: nowrap;
+  margin-bottom: 20px;               /* Cards 3 page eke athara podi space ekak */ 
+            /* Cards 3 page eke pahalata piliwelin enna */      
+}
+.row-info {
+  text-align: center;        /* H1 saha P dekama madata gannawa */
+  padding: 5%;
+  margin-top: -8%;             /* Podi space ekak (optional) */
+}
+
+.row-info h1 {
+  font-size: 2.5rem;         /* Heading eka loku karanna (32px - 40px) */
+  font-weight: 700;          /* Bold karanna (700 = bold) */
+  text-align: center;        /* H1 eka witarak madata ganna */
+  margin-bottom: 10px;       /* P ekath ekka podi gap ekak */
+  color: #111827;            /* Thada kalu paata (optional) */
+  line-height: 1.2;          /* Line athara hariyata thiyanna */
+}
+
+.row-info p {
+  text-align: left;        /* P ekath madata ganna (oni nam) */
+  font-size: 1rem;
+  color: #4b5563;            /* Podi adu kalu paata (optional) */
+}

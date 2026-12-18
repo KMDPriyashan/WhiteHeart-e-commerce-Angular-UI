@@ -7,7 +7,7 @@ import { Hero } from './components/common/hero/hero';
 
 
 @Component({
-  imports: [RouterOutlet,NavBar,Hero],
+  imports: [RouterOutlet,NavBar],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
