@@ -8,7 +8,7 @@ import { Product } from './components/page/product/product';
 
 
 @Component({
-  imports: [RouterOutlet,NavBar,Product],
+  imports: [RouterOutlet,NavBar],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
